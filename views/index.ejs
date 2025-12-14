@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang='pt-br'>
+
+<head>
+    <meta charset='UTF-8'>
+    <title>
+        <%= tituloPagina %>
+    </title>
+    <link rel='stylesheet' href='/css/styles.css'>
+</head>
+
+<body>
+    <h1>
+        <p><a href='/nova'>Criar nova entrada</a></p>
+
+        <%= tituloPagina %>
+    </h1>
+
+    <ul>
+        <% entradas.forEach(entrada=> { %>
+            <li>
+                <h2>
+                    <%= entrada.titulo %>
+                </h2>
+                <small>
+                    <%= entrada.data %>
+                </small>
+                <p>
+                    <%= entrada.texto %>
+                </p>
+
+                
+            </li>
+            <% }) %>
+    </ul>
+
+</body>
+
+</html>
